@@ -24,7 +24,7 @@ This project demonstrates the use of data analytics, machine learning, multimoda
 ---
 
 ## System Architecture
-![Architecture](Multimodal Business Risk Intelligence System Architecture.png)
+![Architecture](architecture.png)
 
 The system contains four independent pipelines:
 
