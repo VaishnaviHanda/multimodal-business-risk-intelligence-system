@@ -24,8 +24,7 @@ This project demonstrates the use of data analytics, machine learning, multimoda
 ---
 
 ## System Architecture
-
-![Architecture](architecture.png)
+![Architecture](Multimodal Business Risk Intelligence System Architecture.png)
 
 The system contains four independent pipelines:
 
@@ -109,6 +108,16 @@ This approach improves accuracy compared to single-dataset models.
 - Cloud deployment
 - Dashboard UI
 - API integration
+
+---
+
+## Dataset
+
+Datasets are not included in this repository due to size limitations.
+
+The project uses financial, review, product, and transaction datasets for multimodal risk analysis.
+
+You can use any similar dataset or download from Kaggle.
 
 ---
 
